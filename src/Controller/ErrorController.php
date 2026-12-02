@@ -9,7 +9,7 @@ final class ErrorController
         http_response_code(404);
 
         View::render('404', [
-            'title' => '404 — Страница не найдена',
+            'title' => '404 - Страница не найдена',
         ]);
     }
 }
