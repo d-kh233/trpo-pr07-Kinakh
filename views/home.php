@@ -1,3 +1,11 @@
+<?php
+/**
+ * @var string $storeName
+ * @var string $tagline
+ * @var array $benefits
+ */
+?>
+
 <section class="hero">
     <h1><?= htmlspecialchars((string)$storeName, ENT_QUOTES, 'UTF-8') ?></h1>
     <p class="tagline"><?= htmlspecialchars((string)$tagline, ENT_QUOTES, 'UTF-8') ?></p>

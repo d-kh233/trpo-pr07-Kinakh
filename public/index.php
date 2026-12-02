@@ -8,7 +8,7 @@ require_once __DIR__ . '/../src/Controller/HomeController.php';
 require_once __DIR__ . '/../src/Controller/CatalogController.php';
 require_once __DIR__ . '/../src/Controller/ErrorController.php';
 
-$homeController = new HomeController(__DIR__ . '/../data/pages.json');
+$homeController = new HomeController(__DIR__ . '/../data/dataset/pages.json');
 
 $routes = [
     'GET' => [
